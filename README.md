@@ -50,7 +50,7 @@ Dashboard feito no Power BI com as tabelas do modelo multidimensional, em duas p
 
 **Página 2: gráficos**
 
-![Dashboard do PIB dos Municípios, página 2 (gráficos)](power-bi/dashboard-print-graficos.png)
+![Dashboard do PIB dos Municípios, página 2 (gráficos)](power-bi/dashboard-print-2.png)
 
 O arquivo do Power BI está em [`power-bi/projeto-pib-municipios.pbix`](power-bi/projeto-pib-municipios.pbix).
 
