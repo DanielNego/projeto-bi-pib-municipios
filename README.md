@@ -73,13 +73,3 @@ projeto-bi-pib-municipios/
 ├── dados/                 ← Base do IBGE (xlsx) e CSVs em dados/csv/
 └── power-bi/              ← Dashboard do Power BI (.pbix e print)
 ```
-
-## 📌 Fases do projeto
-
-- [x] Fase 0 — Perguntas-chave (`docs/crisp-dm/00-perguntas-chave.md`)
-- [x] Fase 1 — Entendimento do negócio
-- [x] Fase 2 — Entendimento dos dados
-- [ ] Fase 3 — Preparação dos dados
-- [ ] Fase 4 — Modelagem
-- [ ] Fase 5 — Avaliação
-- [ ] Fase 6 — Implantação (Deployment)
