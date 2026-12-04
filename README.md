@@ -42,11 +42,19 @@ A base do IBGE foi separada em 1 tabela fato (`fato_pib`) e 4 dimensões (`dim_r
 
 ## 📊 Dashboard no Power BI
 
-Primeira versão do dashboard, feita no Power BI com as tabelas do modelo multidimensional (cartões, tabelas e matriz). Na imagem, o filtro de ano está em 2023. Valores correntes, sem descontar a inflação.
+Dashboard feito no Power BI com as tabelas do modelo multidimensional, em duas páginas. Nas imagens, o filtro de ano está em 2023. Valores correntes, sem descontar a inflação.
 
-![Dashboard do PIB dos Municípios no Power BI](power-bi/dashboard-print.png)
+**Página 1: cartões, tabelas e matriz**
+
+![Dashboard do PIB dos Municípios, página 1](power-bi/dashboard-print.png)
+
+**Página 2: gráficos**
+
+![Dashboard do PIB dos Municípios, página 2 (gráficos)](power-bi/dashboard-print-graficos.png)
 
 O arquivo do Power BI está em [`power-bi/projeto-pib-municipios.pbix`](power-bi/projeto-pib-municipios.pbix).
+
+> Observação: o arquivo foi salvo no formato novo do Power BI (PBIR). Em versões do Power BI Desktop anteriores a março de 2026, é preciso ativar em Arquivo → Opções e configurações → Opções → Recursos de visualização a opção "Armazenar relatórios usando o formato de metadados aprimorado (PBIR)" e reiniciar o programa.
 
 ## 📁 Estrutura do repositório
 
